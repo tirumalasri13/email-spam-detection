@@ -4,21 +4,19 @@ A production-grade **Natural Language Processing (NLP)** pipeline built for high
 
 ---
 
-### 📌 Features
-
-* **95.86% Accuracy:** High-tier performance using Linear SVM.
-* **Dual-Login Logic:** Capability to handle varied datasets (Spam vs Ham).
-* **Hybrid Feature Engineering:** Combines semantic and structural analysis.
-* **Real-time Inference:** CLI-based tool for immediate email testing.
-* **Modular Design:** Clean separation of concerns for easy scalability.
+## 🚀 Features
+- Achieves ~95% accuracy using Linear SVM
+- End-to-end NLP pipeline (preprocessing → vectorization → classification)
+- TF-IDF feature extraction for text analysis
+- Real-time spam prediction via CLI interface
+- Modular and scalable architecture
 
 ---
 
 ### 🛠️ Technologies Used
 
 * **Language:** Python 🐍
-* **Library:** Scikit-Learn (ML Pipeline)
-* **Data Handling:** Pandas & NumPy
+* **Libraries:** Scikit-learn, Pandas, NumPy
 * **Model Persistence:** Joblib (Serialization)
 * **Algorithm:** Support Vector Machine (SVM)
 
@@ -30,6 +28,18 @@ A production-grade **Natural Language Processing (NLP)** pipeline built for high
 * **TF-IDF Vectorization:** Numerical representation of text based on word importance.
 * **Custom Transformers:** Object-oriented classes for metadata extraction.
 * **Linear Kernel SVM:** Optimization algorithm used for high-dimensional text classification.
+
+---
+
+## 📂 Project Structure
+
+Email-spam-detection/
+│── src/              # ML pipeline & prediction logic
+│── data/             # Dataset (emails.csv)
+│── assets/           # Images/screenshots
+│── interface.py      # User interface
+│── requirements.txt  # Dependencies
+│── README.md         # Documentation
 
 ---
 
